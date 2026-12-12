@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#eaf2ff">
+  <meta name="description" content="PHYSVERSE — Explore Physics, Understand the Universe. Ruang belajar fisika untuk siswa SMA.">
+  <title>PHYSVERSE — Explore Physics, Understand the Universe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="auth-screen" id="auth-screen" aria-label="Masuk atau daftar">
+    <div class="auth-sheen" aria-hidden="true"></div>
+    <div class="auth-brand"><span class="physverse-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="21" ry="8"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(120 24 24)"/><circle class="atom-core" cx="24" cy="24" r="4.2"/><circle class="atom-electron" cx="43" cy="16" r="2.2"/></svg></span><span><strong>PHYSVERSE</strong><small>Explore Physics, Understand the Universe</small></span></div>
+    <div class="auth-layout">
+      <div class="auth-intro">
+        <span class="hero-kicker">RUANG BELAJAR FISIKA · SISWA SMA</span>
+        <h1>Belajar Fisika<br>Jadi Lebih <em>Seru!</em></h1>
+        <p>Jelajahi konsep, pahami fenomena, dan taklukkan tantangan fisika bersama PHYSVERSE.</p>
+        <div class="auth-illustration" aria-hidden="true">
+          <svg viewBox="0 0 650 360" role="presentation">
+            <defs><linearGradient id="auth-orbit" x1="0" x2="1"><stop stop-color="#82b8ff"/><stop offset="1" stop-color="#526fe5"/></linearGradient><linearGradient id="auth-book" x1="0" x2="1"><stop stop-color="#315fc1"/><stop offset="1" stop-color="#7398ef"/></linearGradient></defs>
+            <path class="illustration-hill" d="M0 300Q100 230 205 287T410 266T650 290v70H0Z"/>
+            <path class="illustration-wave" d="M6 245c35 0 35-64 70-64s35 96 70 96 35-121 70-121 35 104 70 104 35-72 70-72 35 47 70 47"/>
+            <g class="illustration-atom" transform="translate(390 115)"><ellipse rx="104" ry="36"/><ellipse rx="104" ry="36" transform="rotate(60)"/><ellipse rx="104" ry="36" transform="rotate(120)"/><circle class="atom-nucleus" r="18"/><circle class="atom-dot" cx="98" cy="-3" r="7"/><circle class="atom-dot atom-dot-warm" cx="-42" cy="-82" r="6"/></g>
+            <g class="illustration-pendulum" transform="translate(505 180)"><path d="M0 0v83"/><path d="M-38 83h76"/><circle cx="0" cy="100" r="18"/><path d="M-48 0h96"/></g>
+            <g class="illustration-books" transform="translate(65 291)"><path d="M0 0h184v24H0q-13 0-13-12T0 0Z"/><path d="M9 29h193v23H9q-13 0-13-12t13-11Z"/><path d="M17 57h178v20H17q-12 0-12-10t12-10Z"/><path class="book-line" d="M27 8h114m-105 30h122m-115 28h104"/></g>
+            <g class="illustration-stars"><path d="M260 68v20m-10-10h20M555 44v16m-8-8h16M318 210v14m-7-7h14"/><circle cx="286" cy="47" r="3"/><circle cx="585" cy="132" r="4"/></g>
+          </svg>
+        </div>
+      </div>
+      <div class="auth-card">
+        <div class="auth-card-brand"><span class="auth-card-atom" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="21" ry="8"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(120 24 24)"/><circle class="atom-core" cx="24" cy="24" r="4.2"/></svg></span><strong>PHYSVERSE</strong><small>Explore Physics, Understand the Universe</small></div>
+        <div class="auth-card-head"><span class="eyebrow" id="auth-eyebrow">RUANG BELAJAR · SISWA SMA</span><h2 id="auth-title">Masuk ke akun Anda</h2><p id="auth-subtitle">Lanjutkan perjalanan belajar fisika.</p></div>
+        <form id="login-form" class="auth-form">
+          <label>Username<input name="username" autocomplete="username" required placeholder="contoh@kelas" pattern="[A-Za-z0-9._-]+@[A-Za-z0-9._-]+" title="Username harus memuat simbol @, misalnya nama@kelas"></label>
+          <label>Kata sandi<input name="password" type="password" autocomplete="current-password" required placeholder="Masukkan kata sandi"></label>
+          <label>Masuk sebagai<select name="role" required><option value="student">Siswa</option><option value="teacher">Guru</option></select></label>
+          <p class="auth-error" id="login-error" role="alert" hidden></p>
+          <button class="auth-submit" type="submit">Masuk <span aria-hidden="true">→</span></button>
+          <button class="auth-demo-button" id="demo-login" type="button">Masuk sebagai siswa demo</button>
+          <p class="demo-access-note">Akses materi dan latihan tanpa registrasi. Progres tersimpan di perangkat ini.</p>
+          <p class="auth-switch">Belum memiliki akun? <button type="button" data-auth-view="register">Registrasi</button></p>
+        </form>
+        <form id="register-form" class="auth-form" hidden>
+          <div class="name-fields"><label>Nama Depan<input name="firstName" autocomplete="given-name" required maxlength="60" placeholder="Nama depan"></label><label>Nama Belakang<input name="lastName" autocomplete="family-name" required maxlength="60" placeholder="Nama belakang"></label></div>
+          <label>Nama Username<input name="username" autocomplete="username" required maxlength="64" placeholder="contoh@kelas" pattern="[A-Za-z0-9._-]+@[A-Za-z0-9._-]+" title="Username harus memuat simbol @, misalnya nama@kelas"><small class="field-hint">Gunakan huruf/angka dan sertakan simbol @, contoh: nama@kelas.</small></label>
+          <label>Kata sandi<input name="password" type="password" autocomplete="new-password" required minlength="6" placeholder="Minimal 6 karakter"><small class="field-hint">Minimal 6 karakter.</small></label>
+          <div class="name-fields"><label>Jenis Kelamin<select name="gender" required><option value="" disabled selected>Pilih</option><option value="Perempuan">Perempuan</option><option value="Laki-laki">Laki-laki</option><option value="Memilih tidak menyebutkan">Memilih tidak menyebutkan</option></select></label><label>Daftar sebagai<select name="role" required><option value="student">Siswa</option><option value="teacher">Guru</option></select></label></div>
+          <p class="auth-error" id="register-error" role="alert" hidden></p>
+          <button class="auth-submit" type="submit">Membuat Akun <span aria-hidden="true">→</span></button>
+          <p class="auth-switch">Sudah memiliki akun? <button type="button" data-auth-view="login">Masuk</button></p>
+          <p class="local-account-note">Akun tersimpan di browser dan perangkat ini.</p>
+        </form>
+      </div>
+    </div>
+    <p class="auth-footer">PHYSVERSE <span>·</span> Explore Physics, Understand the Universe</p>
+  </section>
+
+  <div id="learning-site" hidden>
+  <header class="topbar">
+    <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Buka daftar materi" aria-expanded="false">☰</button>
+    <a class="brand" href="#beranda" aria-label="Beranda PHYSVERSE">
+      <span class="physverse-app-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="21" ry="8"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="4.2"/></svg></span>
+      <span><strong>PHYSVERSE</strong><small>Explore Physics, Understand the Universe</small></span>
+    </a>
+    <div class="top-progress"><span id="progress-label">Progres belajar 0%</span><span class="progress-track"><i id="progress-bar"></i></span></div>
+    <div class="account-area"><span class="account-identity"><strong id="account-name"></strong><small id="account-role"></small></span><button class="logout-button" id="logout-button" type="button">Keluar</button></div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi belajar">
+      <div class="sidebar-head"><span class="eyebrow">DAFTAR ISI</span><button class="icon-button sidebar-close" id="menu-close" aria-label="Tutup daftar materi">×</button></div>
+      <nav id="lesson-nav"></nav>
+      <div class="sidebar-footer"><span class="progress-dot"></span><span id="visited-label">0 dari 7 bagian dipelajari</span></div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <main id="main-content" tabindex="-1"></main>
+  </div>
+
+  <dialog id="image-dialog" class="image-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Tutup gambar">×</button>
+    <img id="dialog-image" alt="">
+    <p id="dialog-caption"></p>
+  </dialog>
+  </div>
+  <div id="teacher-site" class="teacher-site" hidden>
+    <header class="teacher-topbar">
+      <div class="teacher-brand"><span class="teacher-brand-icon physverse-app-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="21" ry="8"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="4.2"/></svg></span><span><strong>PHYSVERSE</strong><small>Ruang Guru · SMA</small></span></div>
+      <div class="teacher-account"><span><strong id="teacher-account-name"></strong><small>Guru</small></span><button id="teacher-logout-button" class="logout-button" type="button">Keluar</button></div>
+    </header>
+    <div class="teacher-layout">
+      <aside class="teacher-sidebar">
+        <span class="eyebrow">DASHBOARD GURU</span>
+        <nav class="teacher-nav" aria-label="Navigasi dasbor guru">
+          <button type="button" class="teacher-nav-link active" data-teacher-view="overview"><span>▦</span>Ringkasan</button>
+          <button type="button" class="teacher-nav-link" data-teacher-view="activity"><span>◷</span>Aktivitas siswa</button>
+          <button type="button" class="teacher-nav-link" data-teacher-view="materials"><span>▤</span>Materi pembelajaran</button>
+          <button type="button" class="teacher-nav-link" data-teacher-view="assessments"><span>＋</span>Room soal</button>
+          <button type="button" class="teacher-nav-link" data-teacher-view="results"><span>✓</span>Jawaban &amp; nilai</button>
+        </nav>
+        <section id="teacher-outline" class="teacher-outline" aria-label="Daftar isi materi"></section>
+        <div class="teacher-local-note"><strong>Data lokal</strong><p>Aktivitas, soal, dan jawaban tersimpan di browser ini.</p></div>
+      </aside>
+      <main id="teacher-main" class="teacher-main" tabindex="-1"></main>
+    </div>
+  </div>
+  <script src="learning-store.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="teacher.js" defer></script>
+  <script src="auth.js" defer></script>
+</body>
+</html>

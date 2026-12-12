@@ -1,0 +1,10 @@
+{
+  "format": "physverse-parts",
+  "version": 1,
+  "compression": "gzip",
+  "parts": [
+    "physverse-bahan-ajar.part-001.bin",
+    "physverse-bahan-ajar.part-002.bin"
+  ],
+  "size": 105188660
+}
